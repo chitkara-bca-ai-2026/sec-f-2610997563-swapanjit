@@ -1,0 +1,17 @@
+STUDENT NOTES MANAGEMENT SYSTEM
+CHALLENGE LOG
+
+1. Initially, I forgot to provide the filename in the open() function.
+2. I faced difficulty understanding the difference between write mode ('w') and read mode ('r').
+3. I had difficulty using os.path.exists() to check whether a file exists.
+4. I mixed up the menu operations for saving and viewing notes.
+5. I struggled to understand when to call save() and load() functions.
+6. I learned how to save notes in a text file and retrieve them using file handling.
+
+CONCEPTS LEARNED:
+- File Handling
+- Functions
+- While Loop
+- If-Else Conditions
+- os Module
+- Reading and Writing Files

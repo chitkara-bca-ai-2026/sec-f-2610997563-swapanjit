@@ -1,0 +1,53 @@
+# LAB 18 – MATHEMATICS LEARNING TOOL
+## Challenge Log
+
+### 1. Understanding Recursive Functions
+Initially, I faced some difficulty understanding how recursive functions work. 
+I needed to understand how the factorial function calls itself repeatedly until it reaches the base condition.
+
+### 2. Factorial Base Condition
+I used the condition `n <= 1`, which worked for non-negative integers but also accepted negative numbers. 
+I learned that negative numbers should be validated before calling the factorial function.
+
+### 3. Understanding Fibonacci Recursion
+I initially understood how to calculate a single Fibonacci number using recursion, but I had difficulty generating the complete Fibonacci series.
+
+### 4. Displaying the Complete Fibonacci Series
+At first, I used `fibo(n)` directly inside the print statement. 
+This displayed only one Fibonacci number instead of the complete series.
+
+I learned that I needed to use a `for` loop to call the recursive function repeatedly.
+
+### 5. Incorrect Range
+Initially, I used `range(n+1)` instead of `range(n)`. This generated one extra Fibonacci term.
+
+I corrected it by using `range(n)` to generate exactly the required number of terms.
+
+### 6. List Implementation
+I learned how to create an empty list and use the `append()` method to store each Fibonacci number in the list.
+
+### 7. Indentation and Print Statement
+Initially, I placed the print statement inside the `for` loop, which displayed the list repeatedly. 
+I corrected the indentation by moving the print statement outside the loop.
+
+### 8. Input Validation
+I initially did not include proper validation for negative factorial inputs and non-positive Fibonacci terms. 
+I learned to use `if-else` conditions to handle invalid inputs.
+
+### 9. Menu-Driven Program
+I practised using a `while True` loop to keep displaying the menu until the user selects the exit option. 
+I also used `break` to terminate the program.
+
+### 10. What I Learned
+- How recursion works using base conditions and recursive calls.
+- How to calculate factorial using recursion.
+- How to generate Fibonacci numbers using recursion.
+- How to combine recursion with a for loop.
+- How to store calculated values in a list using `append()`.
+- How to handle invalid inputs using conditional statements.
+- How to create a menu-driven program using a while loop.
+- How indentation affects the execution of Python code.
+
+### Conclusion
+During this lab, I faced challenges mainly with generating the complete Fibonacci series, understanding the range function, list implementation, and indentation. 
+By correcting these mistakes, I improved my understanding of recursion, loops, lists, and conditional statements in Python.

@@ -1,0 +1,11 @@
+Challenges:
+
+1. Understanding file handling in Python.
+2. Creating and opening a text file.
+3. Adding new log entries using append mode.
+4. Displaying the complete log.
+5. Correcting syntax and indentation errors.
+6. Testing all menu options.
+CONCEPTS LEARNED:
+1. i read the pdfs of file handling.
+2. i did practice of file handling.
